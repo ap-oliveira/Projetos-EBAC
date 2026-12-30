@@ -1,0 +1,1 @@
+Projeto de visualização de dados com Python feito para o curso Profissão: Analista de Dados da EBAC. Nesta atividade o processo envolvia usar os dados do arquivo CSV ecommerce_estatistica.csv para criar gráficos.
